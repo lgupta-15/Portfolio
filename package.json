@@ -1,0 +1,12 @@
+{
+  "name": "lakshita-gupta-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lakshita Gupta's responsive portfolio site with a local contact form backend.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
